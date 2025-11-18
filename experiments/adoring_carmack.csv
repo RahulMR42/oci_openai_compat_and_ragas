@@ -1,0 +1,5 @@
+question,grading_notes,response,score,log_file
+What metrics are supported in ragas 0.3?,"- provides abstraction for discrete, numerical and ranking metrics",I couldn't find any relevant documents to answer your question.,fail,logs/rag_run_20251118_190908_8963_2025-11-18T19-09-08-063630.json
+What is ragas 0.3,"- experimentation as the central pillar - provides abstraction for datasets, experiments and metrics - supports evals for RAG, LLM workflows and Agents",I couldn't find any relevant documents to answer your question.,fail,logs/rag_run_20251118_190917_5637_2025-11-18T19-09-17-172478.json
+What is the capital of France?,Paris is the capital,I couldn't find any relevant documents to answer your question.,fail,logs/rag_run_20251118_190923_9090_2025-11-18T19-09-23-116129.json
+how are experiment results stored in ragas 0.3?,"- configured using different backends like local, gdrive, etc - stored under experiments/ folder in the backend storage",I couldn't find any relevant documents to answer your question.,fail,logs/rag_run_20251118_190929_5274_2025-11-18T19-09-29-329771.json

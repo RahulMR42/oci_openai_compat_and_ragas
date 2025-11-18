@@ -1,0 +1,130 @@
+{
+  "run_id": "20251118_185950_1500",
+  "timestamp": "2025-11-18T18:59:58.315563",
+  "query": "What is the capital of France?",
+  "result": {
+    "answer": "Answer: The provided documents discuss ragas in music and do not contain any information about the capital of France. Based on general knowledge, the capital of France is Paris.",
+    "run_id": "20251118_185950_1500"
+  },
+  "num_documents": 5,
+  "traces": [
+    {
+      "event_type": "query_start",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20251118_185950_1500",
+        "question": "What is the capital of France?",
+        "question_length": 30,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "What is the capital of France?",
+        "query_length": 30,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          2,
+          1,
+          1
+        ],
+        "document_ids": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "What is the capital of France?",
+        "query_length": 30,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          2,
+          1,
+          1
+        ],
+        "document_ids": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "event_type": "llm_call",
+      "component": "openai_api",
+      "data": {
+        "operation": "generate_response",
+        "model": "xai.grok-4",
+        "query": "What is the capital of France?",
+        "prompt_length": 520,
+        "context_length": 240,
+        "num_context_docs": 3
+      }
+    },
+    {
+      "event_type": "llm_response",
+      "component": "openai_api",
+      "data": {
+        "operation": "generate_response",
+        "response_length": 177,
+        "usage": {
+          "completion_tokens": 34,
+          "prompt_tokens": 795,
+          "total_tokens": 1147,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 318,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 676,
+            "text_tokens": 795,
+            "image_tokens": 0
+          },
+          "num_sources_used": 0
+        },
+        "model": "xai.grok-4"
+      }
+    },
+    {
+      "event_type": "query_complete",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20251118_185950_1500",
+        "success": true,
+        "response_length": 177,
+        "num_retrieved": 3
+      }
+    }
+  ]
+}
